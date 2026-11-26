@@ -46,6 +46,7 @@ export default function Carousel({ slides }: { slides: Slides }) {
           className="rounded-2xl"
           width={1024}
           height={576}
+          unoptimized
         />
       ) : (
         <iframe
