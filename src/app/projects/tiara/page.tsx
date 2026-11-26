@@ -26,7 +26,7 @@ export default function Tiara() {
   const supplement = "An amusing endeavor, embarked upon solely for the joy of pretending to be a princess."
   const slides: Slides = [
     {
-      url: "https://drive.google.com/uc?export=view&id=1vKpqK2SbF57uHmDedAGnKfEVyGo3wtpY",
+      url: "/photos/projects/tiara/photo-01.jpg",
       type: "image",
     },
     {
@@ -34,15 +34,15 @@ export default function Tiara() {
       type: "iframe",
     },
     {
-      url: "https://drive.google.com/uc?export=view&id=17npm6k45SQrvOTDTFqxYy5vqVYGGpP88",
+      url: "/photos/projects/tiara/photo-02.jpg",
       type: "image",
     },
     {
-      url: "https://drive.google.com/uc?export=view&id=1uYMbvtiepuuQq4NWMp1w_d5Gz6xf4sq0",
+      url: "/photos/projects/tiara/photo-03.jpg",
       type: "image",
     },
     {
-      url: "https://drive.google.com/uc?export=view&id=1P5MqX9MQchDZEL0u-s9aIDxo36QrFH9v",
+      url: "/photos/projects/tiara/photo-04.jpg",
       type: "image",
     },
     {

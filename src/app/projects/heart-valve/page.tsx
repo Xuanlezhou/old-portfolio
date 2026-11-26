@@ -22,7 +22,7 @@ export default function HeartValve() {
   const supplement = "This research project was conducted under the selective Undergraduate Research Programme at NTU, in collaboration with pediatric cardiac surgeons from the KK Women’s and Children’s Hospital in Singapore."
   const slides: Slides = [
     {
-      url: "https://drive.google.com/uc?export=view&id=1XMJY8O8fkSkFbNKTPP__r9taYH_e367o",
+      url: "/photos/projects/heart-valve/photo-01.jpg",
       type: "image",
     },
     {
@@ -30,11 +30,11 @@ export default function HeartValve() {
       type: "iframe",
     },
     {
-      url: "https://drive.google.com/uc?export=view&id=1YFHf-SwpG2IIDbSEhKVz-XZXzh-zww7m",
+      url: "/photos/projects/heart-valve/photo-02.jpg",
       type: "image",
     },
     {
-      url: "https://drive.google.com/uc?export=view&id=1AcC4hWrdG3jpAoSzmK9oWz-eHs9TIX_X",
+      url: "/photos/projects/heart-valve/photo-03.jpg",
       type: "image",
     }
   ];

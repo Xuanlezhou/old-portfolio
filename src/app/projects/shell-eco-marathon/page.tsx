@@ -25,31 +25,31 @@ export default function ShellEcoMarathon() {
   const slides: Slides = [
 
     {
-      url: "https://drive.google.com/uc?export=view&id=1rU0BcN2xmDVWeAZTWTfk-UWDjoH15ZNy",
+      url: "/photos/projects/shell-eco-marathon/photo-01.jpg",
       type: "image",
     },
     {
-      url: "https://drive.google.com/uc?export=view&id=14D_-Nz-_i69adZ_1eASl2aSKuUh4iuVV",
+      url: "/photos/projects/shell-eco-marathon/photo-02.jpg",
       type: "image",
     },
     {
-      url: "https://drive.google.com/uc?export=view&id=1wE-z3Y0hXBT24WJ9LXGur2lNYXZdCgr_",
+      url: "/photos/projects/shell-eco-marathon/photo-03.jpg",
       type: "image",
     },
     {
-      url: "https://drive.google.com/uc?export=view&id=1vu3ejLOkTtkdtkGlJHb7CBGP3EONIDJ4",
+      url: "/photos/projects/shell-eco-marathon/photo-04.jpg",
       type: "image",
     },
     {
-      url: "https://drive.google.com/uc?export=view&id=1BCNKRkOJWPrndntPXqlgJpKsCjTkkr52",
+      url: "/photos/projects/shell-eco-marathon/photo-05.jpg",
       type: "image",
     },
     {
-      url: "https://drive.google.com/uc?export=view&id=1xqJXQq99YR1wDE8va0bgRHQ9SgcsyyxL",
+      url: "/photos/projects/shell-eco-marathon/photo-06.jpg",
       type: "image",
     },
     {
-      url: "https://drive.google.com/uc?export=view&id=1Lf6GbZHy8_-EHf4VYJzNx5vL53MxmzTv",
+      url: "/photos/projects/shell-eco-marathon/photo-07.jpg",
       type: "image",
     },
   ];
