@@ -19,7 +19,7 @@ export default function Juicer() {
   const supplement = "This project was completed as part of the \"Machine Element Design\" module in NTU where students are required to come up with a design for Sugar Cane machines from scratch."
   const slides: Slides = [
     {
-      url: "https://drive.google.com/uc?export=view&id=1VPusvleAeAfUH2MAm_JgBTEN7Pbk-XC9",
+      url: "/photos/projects/juicer/photo-01.jpg",
       type: "image",
     },
     {
@@ -27,23 +27,23 @@ export default function Juicer() {
       type: "iframe",
     },
     {
-      url: "https://drive.google.com/uc?export=view&id=1J30hN-52oYTYL1Gu3XtFK8a48exShM47",
+      url: "/photos/projects/juicer/photo-02.jpg",
       type: "image",
     },
     {
-      url: "https://drive.google.com/uc?export=view&id=1dSSYaB8wAFjSdLYK5H-oLzFEt3kuAgV1",
+      url: "/photos/projects/juicer/photo-03.jpg",
       type: "image",
     },
     {
-      url: "https://drive.google.com/uc?export=view&id=1-ME3KI9g9UYz6WrsgupvezFwMfLe_HWq",
+      url: "/photos/projects/juicer/photo-04.jpg",
       type: "image",
     },
     {
-      url: "https://drive.google.com/uc?export=view&id=1eVv0IUWH2MVX2ktrwFla9SZF4CSPeIqi",
+      url: "/photos/projects/juicer/photo-05.jpg",
       type: "image",
     },
     {
-      url: "https://drive.google.com/uc?export=view&id=1TsHF2Q_fTT0KTRsWoBApd3KUzJbtd0Wg",
+      url: "/photos/projects/juicer/photo-06.jpg",
       type: "image",
     },
   ];

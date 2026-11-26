@@ -20,7 +20,7 @@ export default function RoboticArm() {
   const supplement = "This project was completed under the 'Making and Tinkering' program in NTU where we received a funding of $2000 and emerged 1st amongst 24 other groups."
   const slides: Slides = [
     {
-      url: "https://drive.google.com/uc?export=view&id=1fdZZFt2Mly2DHYcdup-iMHhhjBPZ0x2r",
+      url: "/photos/projects/robotic-arm/photo-01.jpg",
       type: "image",
     },
     {
@@ -28,19 +28,19 @@ export default function RoboticArm() {
       type: "iframe",
     },
     {
-      url: "https://drive.google.com/uc?export=view&id=1s94MLyhWDammb2GCOiIs6WNgu4re0CwP",
+      url: "/photos/projects/robotic-arm/photo-02.jpg",
       type: "image",
     },
     {
-      url: "https://drive.google.com/uc?export=view&id=1d6fJJKi-dgdAn-eAmRdc2L9vDE2LWWjB",
+      url: "/photos/projects/robotic-arm/photo-03.jpg",
       type: "image",
     },
     {
-      url: "https://drive.google.com/uc?export=view&id=17i793HJDlcj0Wr4ogWzFOr-4PiGe3c3e",
+      url: "/photos/projects/robotic-arm/photo-04.jpg",
       type: "image",
     },
     {
-      url: "https://drive.google.com/uc?export=view&id=1j3eMCVKNfQL6juKiatlINLZhDi-k5VcD",
+      url: "/photos/projects/robotic-arm/photo-05.jpg",
       type: "image",
     },
   ];

@@ -26,7 +26,7 @@ export default function ToiletSeat() {
   const supplement = "This design was submitted as part of a competition called ILOOMINATION for tertiary students, organised and run by NEA, to promote safe sanitation and hygiene in public toilets. Our team were in the Top 10 finalists after competing with 50+ teams and were awarded a consolation prize of $300."
   const slides: Slides = [
     {
-      url: "https://drive.google.com/uc?export=view&id=1dF-9EOyW-Fca6NiM-cabx5wgjhJGblM5",
+      url: "/photos/projects/toilet-seat/photo-01.jpg",
       type: "image",
     },
     {
@@ -34,11 +34,11 @@ export default function ToiletSeat() {
       type: "iframe",
     },
     {
-      url: "https://drive.google.com/uc?export=view&id=1cU_D3-IdBQB3UtK46ttBJNM5L-JVJ6iv",
+      url: "/photos/projects/toilet-seat/photo-02.jpg",
       type: "image",
     },
     {
-      url: "https://drive.google.com/uc?export=view&id=1aNu6hbz6ilabrbMQRRkgvXpXTl3RNdLk",
+      url: "/photos/projects/toilet-seat/photo-03.jpg",
       type: "image",
     },
     

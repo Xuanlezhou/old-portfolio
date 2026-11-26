@@ -22,7 +22,7 @@ export default function TensegrityBridge() {
   )
   const slides: Slides = [
     {
-      url: "https://drive.google.com/uc?export=view&id=1PKdTRfHu-QGTTopvLjme29I6clnQdE-K",
+      url: "/photos/projects/tensegrity-bridge/photo-01.jpg",
       type: "image",
     },
     {
@@ -30,11 +30,11 @@ export default function TensegrityBridge() {
       type: "iframe",
     },
     {
-      url: "https://drive.google.com/uc?export=view&id=18y7EbNxtaWuflt0hCH13kFX0wLvDRrS0",
+      url: "/photos/projects/tensegrity-bridge/photo-02.jpg",
       type: "image",
     },
     {
-      url: "https://drive.google.com/uc?export=view&id=1LW7fGkM-nhNuYSc0SNdBK7ArHmmHV1x3",
+      url: "/photos/projects/tensegrity-bridge/photo-03.jpg",
       type: "image",
     },
   ];

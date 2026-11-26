@@ -24,7 +24,7 @@ export default function Sunfryer() {
   const supplement = "This design was submitted under BESCO’s closed-door Cookware Innovation Competition 'seeking innovative ideas among creative students' for potential products."
   const slides: Slides = [
     {
-      url: "https://drive.google.com/uc?export=view&id=1mgIDAVcPAuMXOUuvlrf5_KNq5knxPx0x",
+      url: "/photos/projects/sunfryer/photo-01.jpg",
       type: "image",
     },
     {
@@ -32,11 +32,11 @@ export default function Sunfryer() {
       type: "iframe",
     },
     {
-      url: "https://drive.google.com/uc?export=view&id=1Mru3B4KsKmeMNwtWlHtPi5e9CMKmYiLa",
+      url: "/photos/projects/sunfryer/photo-02.jpg",
       type: "image",
     },
     {
-      url: "https://drive.google.com/uc?export=view&id=1Y5B7GiitPubYRKszXGa-NgJCvCpmgQES",
+      url: "/photos/projects/sunfryer/photo-03.jpg",
       type: "image",
     },
   ];

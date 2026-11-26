@@ -23,7 +23,7 @@ export default function Pill() {
   const supplement = "This project was completed under a module called \"Engineering Innovation and Design (EID) Program\" in NTU aimed at helping students experience some of the practical learning in preparation for an engineering or technopreneur career. We received a funding of $200 and were awarded an A."
   const slides: Slides = [
     {
-      url: "https://drive.google.com/uc?export=view&id=1XsiND42EaqQLLIZtUqk4Bd7pWfYiGCdJ",
+      url: "/photos/projects/pill/photo-01.jpg",
       type: "image",
     },
     {
@@ -31,7 +31,7 @@ export default function Pill() {
       type: "iframe",
     },
     {
-      url: "https://drive.google.com/uc?export=view&id=1ACHv7RmqqL6hgT3mSYmnc24WbYMnNhAO",
+      url: "/photos/projects/pill/photo-02.jpg",
       type: "image",
     },
     {
@@ -47,7 +47,7 @@ export default function Pill() {
       type: "iframe",
     },
     {
-      url: "https://drive.google.com/uc?export=view&id=1TZDJiyL5Q0hV8duOWf_9O9ovoPpElRFb",
+      url: "/photos/projects/pill/photo-03.jpg",
       type: "image",
     },
     // {
