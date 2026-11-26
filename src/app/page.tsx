@@ -1,77 +1,54 @@
-import Image from "next/image";
-import Link from "next/link";
-import Footer from "./components/footer";
 import Navbar from "./components/navbar";
+import Image from "next/image";
+import Footer from "./components/footer";
 
 export default function Home() {
   return (
     <div>
       <Navbar />
 
-      <main className="mx-auto max-w-5xl px-6">
-        <section
-          aria-labelledby="intro-heading"
-          className="grid items-center gap-8 py-12 md:grid-cols-2 md:gap-12 md:py-20"
-        >
-          <div>
-            <h1
-              id="intro-heading"
-              className="text-4xl font-semibold tracking-tight sm:text-5xl"
-            >
-              Mechanical Engineer
-            </h1>
+      <main className="px-6">
+        <h1 className="my-8 text-center text-3xl font-light text-[#54c5b3]">
+          Mechanical Engineer
+        </h1>
 
-            <p className="mt-5 max-w-md text-lg leading-relaxed">
-              Hi, I’m Xuanle. I design and prototype hardware for terahertz
-              imaging systems at TeraDAR in Boston.
-            </p>
-
-            <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3">
-              <Link
-                href="/projects"
-                className="rounded-md bg-[#26776b] px-5 py-3 font-medium text-white hover:bg-[#1e6158]"
-              >
-                View projects
-              </Link>
-
-              <a
-                href="https://teradar.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="py-3 font-medium text-[#26776b] underline underline-offset-4 hover:text-[#1e6158]"
-              >
-                Watch the TeraDAR video
-                <span aria-hidden="true"> ↗</span>
-                <span className="sr-only"> (opens in a new tab)</span>
-              </a>
-            </div>
-          </div>
-
+        <div className="flex justify-center">
           <Image
+            className="rounded-full"
             src="/photos/profile.jpg"
             alt="Portrait of Xuanle"
-            width={320}
-            height={320}
+            width={200}
+            height={200}
             unoptimized
-            className="aspect-square w-full max-w-xs rounded-2xl object-cover md:justify-self-end"
           />
-        </section>
+        </div>
 
-        <section
-          aria-labelledby="about-heading"
-          className="border-t border-black/10 py-10 md:py-14"
-        >
-          <h2 id="about-heading" className="text-2xl font-semibold">
-            About me
-          </h2>
-          <p className="mt-4 max-w-2xl text-lg leading-relaxed">
-            I grew up in Singapore and used to take apart my Uniball Signo
-            0.38 pens just to see how they worked. I went on to study
-            mechanical engineering at Nanyang Technological University.
-            Along the way, Google SketchUp became SolidWorks, and Plasticine
-            became 3D-printed prototypes.
+        <div className="mt-5 flex flex-col items-center space-y-4 pb-8">
+          <p className="max-w-3xl text-center">
+            Hello! My name is Xuanle!
           </p>
-        </section>
+
+          <p className="max-w-4xl text-center">
+            I grew up in Singapore and studied Mechanical Engineering at
+            Nanyang Technological University. Today, I design and prototype
+            hardware for terahertz imaging systems at TeraDAR in Boston.
+          </p>
+
+          <p className="max-w-3xl leading-loose sm:text-justify">
+            I’ve been intrigued by how things work for as long as I can
+            remember. I used to take apart my Uniball Signo 0.38 pens and
+            tried to build a remote-controlled airplane with my brother.
+            At NTU, I went from Google SketchUp to SolidWorks and from
+            Plasticine to 3D-printed prototypes.
+          </p>
+
+          <a
+            href="https://teradar.com/"
+            className="underline underline-offset-4"
+          >
+            Watch the TeraDAR video on their website
+          </a>
+        </div>
       </main>
 
       <Footer />
