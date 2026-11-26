@@ -29,25 +29,24 @@ export default function Home() {
           </p>
 
           <p className="max-w-4xl text-center">
-            I grew up in Singapore and studied Mechanical Engineering at
+            I grew up in Singapore and studied mechanical engineering at
             Nanyang Technological University. Today, I design and prototype
-            hardware for terahertz imaging systems at TeraDAR in Boston.
+            hardware for terahertz imaging systems at{" "}
+            <a
+              href="https://teradar.com/"
+              className="underline underline-offset-4"
+            >
+              TeraDAR
+            </a>{" "}
+            in Boston.
           </p>
 
           <p className="max-w-3xl leading-loose sm:text-justify">
-            I’ve been intrigued by how things work for as long as I can
-            remember. I used to take apart my Uniball Signo 0.38 pens and
-            tried to build a remote-controlled airplane with my brother.
-            At NTU, I went from Google SketchUp to SolidWorks and from
-            Plasticine to 3D-printed prototypes.
+            I’ve been curious about how things work for as long as I can
+            remember. As a kid, I used to take apart my Uni-ball Signo 0.38
+            pens. My brother and I even tried to build a remote-controlled
+            airplane together. Years later, in 2026, I became a private pilot!
           </p>
-
-          <a
-            href="https://teradar.com/"
-            className="underline underline-offset-4"
-          >
-            Watch the TeraDAR video on their website
-          </a>
         </div>
       </main>
 
